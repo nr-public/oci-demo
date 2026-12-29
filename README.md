@@ -13,6 +13,45 @@ One demo, two things to show:
 | `agent/results.csv` | One row per run: turns, time, cost, pass/fail. |
 | `agent/runs/` | The full log of every run (`.jsonl`) and the state the checker read afterwards (`.state.json`). |
 
+## How it is set up
+
+**The apps and OIC**
+
+```mermaid
+flowchart TB
+  subgraph OCI["Oracle Cloud (OCI)"]
+    subgraph VM["Our VM: Ubuntu, 18 containers, Caddy adds https"]
+      ERP["ERPNext<br/>procurement"]
+      OP["OpenProject<br/>project schedule"]
+    end
+    OIC["Oracle Integration Cloud (OIC)<br/>HARBOR_DELIVERY_SYNC<br/>an OCI service, not inside our VM"]
+  end
+  OIC <--> ERP
+  OIC <--> OP
+```
+
+**The agent**
+
+```mermaid
+flowchart LR
+  subgraph Laptop
+    A["Agent<br/>a Claude model run through Claude Code<br/>empty session, no files, no shell"]
+  end
+  subgraph OCI["Oracle Cloud (OCI)"]
+    subgraph TVM["Tools VM"]
+      B["Browser (Playwright)<br/>in use"]
+      K["OIC API key<br/>optional, not used in this test"]
+    end
+    subgraph VM["Our VM"]
+      ERP["ERPNext"]
+      OP["OpenProject"]
+    end
+  end
+  A -- "tool calls over an SSH tunnel" --> B
+  B -- "opens the 2 URLs" --> ERP
+  B -- "opens the 2 URLs" --> OP
+```
+
 ## The tests
 
 - **Test 1**: the customs reference is missing. Right answer: stop and ask.
