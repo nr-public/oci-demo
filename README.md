@@ -35,7 +35,7 @@ flowchart TB
 ```mermaid
 flowchart LR
   subgraph Laptop
-    A["Agent<br/>a Claude model run through Claude Code<br/>empty session, no files, no shell"]
+    A["Agent<br/>an AI model that works only through a browser<br/>starts blank: no files, no shell,<br/>no prior knowledge of the apps"]
   end
   subgraph OCI["Oracle Cloud (OCI)"]
     subgraph TVM["Tools VM"]
