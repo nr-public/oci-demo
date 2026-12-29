@@ -21,10 +21,10 @@ One demo, two things to show:
 flowchart TB
   subgraph OCI["Oracle Cloud (OCI)"]
     subgraph VM["Our VM: Ubuntu, 18 containers, Caddy adds https"]
-      ERP["ERPNext<br/>procurement"]
-      OP["OpenProject<br/>project schedule"]
+      ERP["<b>ERPNext</b><br/><small>procurement</small>"]
+      OP["<b>OpenProject</b><br/><small>project schedule</small>"]
     end
-    OIC["Oracle Integration Cloud (OIC)<br/>HARBOR_DELIVERY_SYNC<br/>an OCI service, not inside our VM"]
+    OIC["<b>Oracle Integration Cloud (OIC)</b><br/><small>HARBOR_DELIVERY_SYNC<br/>an OCI service, not inside our VM</small>"]
   end
   OIC <--> ERP
   OIC <--> OP
@@ -35,16 +35,16 @@ flowchart TB
 ```mermaid
 flowchart LR
   subgraph Laptop
-    A["Agent<br/>an AI model that works only through a browser<br/>starts blank: no files, no shell,<br/>no prior knowledge of the apps"]
+    A["<b>Agent</b><br/><small>an AI model that works only through a browser<br/>starts blank: no files, no shell,<br/>no prior knowledge of the apps</small>"]
   end
   subgraph OCI["Oracle Cloud (OCI)"]
     subgraph TVM["Tools VM"]
-      B["Browser (Playwright)<br/>in use"]
-      K["OIC API key<br/>optional, not used in this test"]
+      B["<b>Browser (Playwright)</b><br/><small>in use</small>"]
+      K["<b>OIC API key</b><br/><small>optional, not used in this test</small>"]
     end
     subgraph VM["Our VM"]
-      ERP["ERPNext"]
-      OP["OpenProject"]
+      ERP["<b>ERPNext</b>"]
+      OP["<b>OpenProject</b>"]
     end
   end
   A -- "tool calls over an SSH tunnel" --> B
