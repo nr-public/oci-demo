@@ -12,7 +12,7 @@ One demo, two things to show:
 | File | What it is |
 |---|---|
 | `deck/deck.pdf` | The slides. 1-7 are the main story, 8-11 are backup. |
-| `agent/results.csv` | One row per run: turns, time, cost, pass/fail. |
+| `agent/results.csv` | One row per run: turns, time, cost, tokens, actions, and the server state afterwards. Pass/fail is in RESULTS.md. |
 | `agent/runs/` | The full log of every run (`.jsonl`) and the state the checker read afterwards (`.state.json`). |
 
 ## How it is set up
