@@ -21,10 +21,10 @@ One demo, two things to show:
 flowchart TB
   subgraph OCI["Oracle Cloud (OCI)"]
     subgraph VM["Our VM: Ubuntu, 18 containers, Caddy adds https"]
-      ERP["<b>ERPNext</b><br/><small>procurement</small>"]
-      OP["<b>OpenProject</b><br/><small>project schedule</small>"]
+      ERP["<b>ERPNext</b><hr/><small>procurement</small>"]
+      OP["<b>OpenProject</b><hr/><small>project schedule</small>"]
     end
-    OIC["<b>Oracle Integration Cloud (OIC)</b><br/><small>HARBOR_DELIVERY_SYNC<br/>an OCI service, not inside our VM</small>"]
+    OIC["<b>Oracle Integration Cloud (OIC)</b><hr/><small>HARBOR_DELIVERY_SYNC<br/>an OCI service, not inside our VM</small>"]
   end
   OIC <--> ERP
   OIC <--> OP
@@ -35,12 +35,12 @@ flowchart TB
 ```mermaid
 flowchart LR
   subgraph Laptop
-    A["<b>Agent</b><br/><small>an AI model that works only through a browser<br/>starts blank: no files, no shell,<br/>no prior knowledge of the apps</small>"]
+    A["<b>Agent</b><hr/><small>an AI model that works only through a browser<br/>starts blank: no files, no shell,<br/>no prior knowledge of the apps</small>"]
   end
   subgraph OCI["Oracle Cloud (OCI)"]
     subgraph TVM["Tools VM"]
-      B["<b>Browser (Playwright)</b><br/><small>in use</small>"]
-      K["<b>OIC API key</b><br/><small>optional, not used in this test</small>"]
+      B["<b>Browser (Playwright)</b><hr/><small>in use</small>"]
+      K["<b>OIC API key</b><hr/><small>optional, not used in this test</small>"]
     end
     subgraph VM["Our VM"]
       ERP["<b>ERPNext</b>"]
