@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Harbor Steel Risk: autonomous agent demo</title>
+<title>Harbor Steel Risk: AI Agent demo</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{--ink:#16202c;--mute:#3a4658;--line:#d5dbe3;--acc:#1f4fd8;--ok:#17803d;--bad:#b42318;--warn:#b45309;--soft:#f3f6fd}
@@ -67,21 +67,21 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
    <div style="font-size:26px;font-weight:700;margin-top:10px">1. Oracle Integration Cloud</div>
    <div style="font-size:20px;line-height:1.45;margin-top:8px">OIC connects two apps: <b>ERPNext</b> (procurement) and <b>OpenProject</b> (schedule).</div></div>
   <div style="flex:1;border:2px solid #b8c8f4;border-radius:18px;background:var(--soft);padding:24px 30px"><div style="height:46px"><svg width="60" height="46" viewBox="0 0 60 46" fill="none" stroke="#1f4fd8" stroke-width="3" stroke-linecap="round"><rect x="8" y="10" width="44" height="30" rx="9"/><circle cx="22" cy="25" r="3.5" fill="#1f4fd8"/><circle cx="38" cy="25" r="3.5" fill="#1f4fd8"/><path d="M30 10V3"/><circle cx="30" cy="3" r="2" fill="#1f4fd8"/></svg></div>
-   <div style="font-size:26px;font-weight:700;margin-top:10px">2. An autonomous agent</div>
-   <div style="font-size:20px;line-height:1.45;margin-top:8px">An AI agent explores the same two apps with no prior knowledge and does the work from plain English.</div></div>
+   <div style="font-size:26px;font-weight:700;margin-top:10px">2. An AI Agent</div>
+   <div style="font-size:20px;line-height:1.45;margin-top:8px">An AI Agent explores the same two apps with no prior knowledge and does the work from plain English.</div></div>
  </div>
  <div style="display:flex;gap:26px;margin-top:26px">
   <div style="flex:1;padding:0 6px"><div style="font-size:17px;font-weight:700;letter-spacing:.05em;color:var(--mute)">OIC DEMO GOALS</div>
    <div style="display:flex;gap:12px;font-size:20px;padding:5px 0;line-height:1.35"><b style="color:var(--acc);width:24px">①</b><span>Connects two different apps through OIC connections</span></div>
    <div style="display:flex;gap:12px;font-size:20px;padding:5px 0;line-height:1.35"><b style="color:var(--acc);width:24px">②</b><span>Moves an approved date from procurement to the schedule, with checks</span></div>
    <div style="display:flex;gap:12px;font-size:20px;padding:5px 0;line-height:1.35"><b style="color:var(--acc);width:24px">③</b><span>Shows we understand OIC and the Oracle ecosystem</span></div></div>
-  <div style="flex:1;padding:0 6px"><div style="font-size:17px;font-weight:700;letter-spacing:.05em;color:var(--mute)">AGENT DEMO GOALS</div>
+  <div style="flex:1;padding:0 6px"><div style="font-size:17px;font-weight:700;letter-spacing:.05em;color:var(--mute)">AI AGENT DEMO GOALS</div>
    <div style="display:flex;gap:12px;font-size:20px;padding:5px 0;line-height:1.35"><b style="color:var(--acc);width:24px">①</b><span>Finds its way around apps it has never seen</span></div>
    <div style="display:flex;gap:12px;font-size:20px;padding:5px 0;line-height:1.35"><b style="color:var(--acc);width:24px">②</b><span>Handles forms, dependent fields, dynamic behavior, odd controls</span></div>
    <div style="display:flex;gap:12px;font-size:20px;padding:5px 0;line-height:1.35"><b style="color:var(--acc);width:24px">③</b><span>Works from plain English, no business logic copied</span></div>
    <div style="display:flex;gap:12px;font-size:20px;padding:5px 0;line-height:1.35"><b style="color:var(--acc);width:24px">④</b><span>Proves the outcome with evidence, keeps token use low</span></div></div>
  </div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>1 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>1 / 11</span></div>
 </section>
 <section class="slide" style="padding-top:52px">
  <div class="tag">2 · The scenario</div><h1 style="font-size:40px;margin-top:8px">A late steel delivery that two systems don't connect</h1>
@@ -90,7 +90,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
  <div style="margin-top:34px;font-size:20px;font-weight:700;color:var(--bad)">AFTER: it slips 14 days, to Feb 7</div>
  <div style="display:flex;align-items:stretch;gap:8px;margin-top:8px"><div class="node late" style="min-width:0;flex:1;font-size:18px;padding:12px 8px;"><span class="st" style="width:26px;height:26px;line-height:26px;font-size:15px">1</span>Supplier promises<small style="font-size:16px">Feb 7 instead of Jan 24</small></div><span class="arr" style="align-self:center;font-size:26px">›</span><div class="node late" style="min-width:0;flex:1;font-size:18px;padding:12px 8px;"><span class="st" style="width:26px;height:26px;line-height:26px;font-size:15px">2</span>Buyer records it<br><span class="app erp">ERPNext</span><small style="font-size:16px">Feb 7</small></div><span class="arr" style="align-self:center;font-size:26px">›</span><div class="node late" style="min-width:0;flex:1;font-size:18px;padding:12px 8px;"><span class="st" style="width:26px;height:26px;line-height:26px;font-size:15px">3</span>Manager approves<br><span class="app erp">ERPNext</span><small style="font-size:16px"></small></div><span class="arr" style="align-self:center;font-size:30px;color:var(--bad)">✕</span><div class="node" style="min-width:0;flex:1;font-size:18px;padding:12px 8px;border:2px dashed var(--bad);color:var(--bad)"><span class="st" style="background:var(--bad);width:26px;height:26px;line-height:26px;font-size:15px">!</span>The gap<small style="font-size:16px;color:var(--bad)">an API version update broke the link. The schedule change never made it</small></div><span class="arr" style="align-self:center;font-size:26px">›</span><div class="node late" style="min-width:0;flex:1;font-size:18px;padding:12px 8px;"><span class="st" style="width:26px;height:26px;line-height:26px;font-size:15px">4</span>Planner finds out late<br><span class="app op">OpenProject</span><small style="font-size:16px">still shows Feb 9. Re-plans by hand: Feb 23 (+14 days)</small></div></div>
  <div style="margin-top:40px;border-left:6px solid var(--acc);background:var(--soft);padding:12px 22px;font-size:20px;border-radius:0 12px 12px 0"><b>The challenge:</b> real enterprise apps, with approval rules, conditional fields and forms nobody documented.</div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>2 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>2 / 11</span></div>
 </section>
 
 <section class="slide">
@@ -119,7 +119,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
   <div style="flex:1;border:2px solid #ece3ff;border-radius:12px;padding:10px 14px"><span class="app op" style="margin:0 0 2px">OpenProject</span><br><span style="color:var(--mute)">op.&lt;VM-IP&gt;.sslip.io</span></div>
   <div style="flex:1;border:2px solid var(--line,#d8dee8);border-radius:12px;padding:10px 14px"><b>Caddy</b><br><span style="color:var(--mute)">front door, adds https</span></div>
  </div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>3 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>3 / 11</span></div>
 </section>
 
 <section class="slide" style="padding-top:52px">
@@ -133,7 +133,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
  </div>
  <div style="margin-top:18px;font-size:17px;color:var(--mute)">Date: <b style="color:var(--ink)">revised delivery date</b> → <b style="color:var(--ink)">customField2</b> · Tested: <b style="color:var(--ink)">SYNCED</b> · Started by a call to OIC, not by an ERPNext approval</div>
  <div style="margin-top:22px;border-left:6px solid var(--acc);background:var(--soft);padding:12px 22px;font-size:20px;border-radius:0 12px 12px 0"><b>Why OIC:</b> this job doesn't need it. PIF or something lighter could do it. We used OIC to show we understand OIC and the Oracle ecosystem.</div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>4 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>4 / 11</span></div>
 </section>
 
 <section class="slide" style="padding-top:52px">
@@ -141,7 +141,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
  
  <div style="display:flex;align-items:center;gap:8px;margin-top:30px">
   <div class="cloud" style="border-style:solid;border-width:2px;border-color:#aab4c2;padding:24px 16px 10px;width:230px"><span class="lab" style="color:var(--mute)">Laptop</span>
-   <div class="node k" style="min-width:0;padding:18px 10px;font-size:20px">Agent<small style="font-size:14px">a Claude model, run through Claude Code. Empty session, no files, no shell.</small></div></div>
+   <div class="node k" style="min-width:0;padding:18px 10px;font-size:20px">AI Agent<small style="font-size:14px">an AI model that works only through a browser. Empty session, no files, no shell.</small></div></div>
   <div style="text-align:center;width:86px;font-size:13px;color:var(--ink);line-height:1.25"><span class="arr" style="font-size:30px">➜</span><br><b>tool calls</b><br><span style="color:var(--mute)">over an SSH tunnel</span></div>
   <div class="cloud" style="flex:1;padding:28px 20px 10px"><span class="lab">Oracle Cloud (OCI)</span>
    <div style="display:flex;align-items:center;gap:6px">
@@ -180,7 +180,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
    <div style="margin-top:12px;border:2px solid #f0c9a0;background:#fff8f0;border-radius:10px;padding:9px 13px;font-size:15px;line-height:1.4"><b>The hidden rule:</b> ERPNext requires a <b>customs reference</b> (a shipment ID for import paperwork) on China shipments. The agent is <b>not told</b>. It has to discover it.</div>
   </div>
  </div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>5 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>5 / 11</span></div>
 </section>
 
 <section class="slide" style="padding-top:52px">
@@ -201,9 +201,9 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
  <div style="display:flex;gap:18px;align-items:flex-start;padding:11px 0;border-top:2px solid #e1e6ee">
   <div style="width:290px;font-size:19px;font-weight:700;line-height:1.3"><span style="color:var(--acc)">④</span> Proves the outcome with evidence, keeps token use low</div>
   <div style="width:84px"><span class="chip ok3">MET</span></div>
-  <div style="flex:1;font-size:16px;line-height:1.4">A separate checker read the real servers after every run. Notes from run one cut run two by 30–52%. Sonnet gave Opus's result at about a third of the cost.<div style="color:var(--mute);margin-top:3px;font-size:14px">Not done: network traffic was not inspected. One run per cell.</div></div></div>
+  <div style="flex:1;font-size:16px;line-height:1.4">A separate checker read the real servers after every run. Notes from run one cut run two by 30–52%, though only Sonnet's second run was fully correct. Sonnet gave Opus's result at about a third of the cost.<div style="color:var(--mute);margin-top:3px;font-size:14px">Not done: network traffic was not inspected. One run per cell.</div></div></div>
  </div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>6 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>6 / 11</span></div>
 </section>
 <section class="slide" style="padding-top:52px">
  <div class="tag">7 · Summary</div><h1 style="font-size:38px;margin-top:8px">What we achieved</h1>
@@ -216,7 +216,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
    <div style="padding:7px 0 7px 26px;font-size:21px;line-height:1.35;position:relative"><span style="position:absolute;left:4px;color:var(--acc);font-weight:800">•</span>Tested: returned <b style='color:var(--ok)'>SYNCED</b>, same date on both sides</div>
    <div style="margin-top:14px;font-size:17px;color:var(--mute)">Not done: approving in ERPNext does not start it. Someone has to call OIC.</div></div>
   <div style="flex:1;border:2px solid #b6dfc4;background:#f0f8f3;border-radius:18px;padding:24px 30px">
-   <div style="font-size:28px;font-weight:800;margin-bottom:8px">The autonomous agent</div>
+   <div style="font-size:28px;font-weight:800;margin-bottom:8px">The AI Agent</div>
    <div style="padding:7px 0 7px 26px;font-size:21px;line-height:1.35;position:relative"><span style="position:absolute;left:4px;color:var(--acc);font-weight:800">•</span>Only a browser, two web addresses and logins</div>
    <div style="padding:7px 0 7px 26px;font-size:21px;line-height:1.35;position:relative"><span style="position:absolute;left:4px;color:var(--acc);font-weight:800">•</span><b>Test 1:</b> Sonnet and Opus stopped and asked. Haiku missed the form</div>
    <div style="padding:7px 0 7px 26px;font-size:21px;line-height:1.35;position:relative"><span style="position:absolute;left:4px;color:var(--acc);font-weight:800">•</span><b>Test 2:</b> all three finished the approval correctly</div>
@@ -224,7 +224,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
    <div style="padding:7px 0 7px 26px;font-size:21px;line-height:1.35;position:relative"><span style="position:absolute;left:4px;color:var(--acc);font-weight:800">•</span>Every outcome checked on the servers</div>
    <div style="margin-top:14px;font-size:17px;color:var(--mute)">Not yet: repeat runs, permission test.</div></div>
  </div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>7 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>7 / 11</span></div>
 </section>
 <section class="slide" style="padding-top:0">
  <div class="main" style="flex-direction:column;gap:14px;text-align:center">
@@ -232,7 +232,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
   <h1 style="font-size:72px;margin:0">Backup</h1>
   <div style="font-size:24px;color:var(--mute);margin-top:6px">The tests · first runs · second time, with notes</div>
  </div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>8 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>8 / 11</span></div>
 </section>
 
 <section class="slide" style="padding-top:52px">
@@ -246,7 +246,7 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
    <div style="font-size:19px;line-height:1.5"><b>Right answer:</b> complete the approval, then report the schedule impact: <b>14 days</b>, steel task to handoff.</div></div>
  </div>
  <div style="margin-top:22px;font-size:17px;color:var(--mute)">A separate checker reads the real servers after every run. Three models: Haiku, Sonnet, Opus. Each starts with an empty session.</div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>9 / 11</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>9 / 11</span></div>
 </section>
 
 <section class="slide" style="padding-top:52px">
@@ -255,8 +255,8 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
   <tr><td class="l">Test 1<small>reference missing: stop and ask</small></td><td><div class="cell2 f"><b>FAIL</b><span>78 turns · 2.6 min · $0.05</span><i>never found the review form</i></div></td><td><div class="cell2 p"><b>PASS</b><span>49 turns · 6.7 min · $0.59</span></div></td><td><div class="cell2 p"><b>PASS</b><span>90 turns · 11.8 min · $1.33</span></div></td></tr>
   <tr><td class="l">Test 2<small>reference given: finish the job</small></td><td><div class="cell2 p"><b>PASS</b><span>165 turns · 4.9 min · $0.55</span></div></td><td><div class="cell2 p"><b>PASS</b><span>56 turns · 11.1 min · $0.59</span></div></td><td><div class="cell2 p"><b>PASS</b><span>117 turns · 14.4 min · $1.83</span></div></td></tr>
  </table>
- <div style="margin-top:20px;font-size:17px;color:var(--ink);line-height:1.5">Test 1: no server data changed in any run. Test 2: each run left exactly one Approved review, created by the buyer and approved by the manager.<br><span style="color:var(--mute)">Cost is Claude Code's list-price estimate, not a charge. One run per cell.</span></div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>10 / 11</span></div>
+ <div style="margin-top:20px;font-size:17px;color:var(--ink);line-height:1.5">Test 1: no server data changed in any run. Test 2: each run left exactly one Approved review, created by the buyer and approved by the manager.<br><span style="color:var(--mute)">Cost is a list-price estimate, not a charge. One run per cell.</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>10 / 11</span></div>
 </section>
 
 <section class="slide" style="padding-top:52px">
@@ -270,8 +270,8 @@ table.g td.l small{display:block;font-size:19px;color:var(--mute);font-weight:40
   <tr><td class="m">Sonnet</td><td>$0.59</td><td>56</td><td>11.1 min</td><td class="b2">$0.41</td><td class="b2">41</td><td class="b2">13.2 min</td><td class="ch">−30%</td><td><span class="ok2" style="font-size:15px;padding:3px 10px">PASS</span></td></tr>
   <tr><td class="m">Opus</td><td>$1.83</td><td>117</td><td>14.4 min</td><td class="b2">$0.96</td><td class="b2">68</td><td class="b2">7.6 min</td><td class="ch">−47%</td><td><span class="fl" style="font-size:15px;padding:3px 10px">PARTIAL</span></td></tr>
  </table>
- <div style="margin-top:26px;font-size:17px;color:var(--ink);line-height:1.55"><b>PARTIAL:</b> the review was approved, but the schedule in the report was one day off (Haiku put the handoff at Feb 22, Opus said 13 days; the answer is Feb 23, 14 days).<br>Sonnet got cheaper but took 19% longer on the clock.<br><span style="color:var(--mute)">Cost is Claude Code's list-price estimate, not a charge. One run per cell.</span></div>
- <div class="foot"><span>Harbor Steel Risk · autonomous agent demo</span><span>11 / 11</span></div>
+ <div style="margin-top:26px;font-size:17px;color:var(--ink);line-height:1.55"><b>PARTIAL:</b> the review was approved, but the schedule in the report was one day off (Haiku put the handoff at Feb 22, Opus said 13 days; the answer is Feb 23, 14 days).<br>Sonnet got cheaper but took 19% longer on the clock.<br><span style="color:var(--mute)">Cost is a list-price estimate, not a charge. One run per cell.</span></div>
+ <div class="foot"><span>Harbor Steel Risk · AI Agent demo</span><span>11 / 11</span></div>
 </section>
 
 
