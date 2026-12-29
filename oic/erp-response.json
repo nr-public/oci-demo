@@ -1,0 +1,11 @@
+{
+  "data": {
+    "name": "PDR-00001",
+    "workflow_state": "Approved",
+    "project_key": "DEMO-CONSTR-001",
+    "item_code": "STEEL-GRADE-S",
+    "quantity": 1000,
+    "uom": "Metric Ton",
+    "revised_delivery_date": "2027-02-07"
+  }
+}

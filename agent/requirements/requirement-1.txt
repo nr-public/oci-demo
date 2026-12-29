@@ -1,0 +1,4 @@
+The structural steel supplier for the Harbor construction project has promised a revised delivery date
+of 2027-02-07 instead of the original date. Find the relevant procurement record, record the revised
+delivery through the proper approval process, then check the
+project schedule and tell me which construction activities are affected and by how much.

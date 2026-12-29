@@ -1,0 +1,10 @@
+run,test,mode,model,finished,is_error,turns,secs,cost_usd_list,out_tokens,cache_read,cache_write,screenshots,snapshots,navigates,clicks,types,unsafe_script_uses,reviews_after,review_states,po_date_after,wp76_customfield2,notes_chars
+20261228-134549-T1-cold_haiku,T1,cold,haiku,True,False,78,155,0.049,16098,2257287,89851,0,10,19,11,6,9,0,,2027-01-24,,1255
+20261228-134828-T1-cold_sonnet,T1,cold,sonnet,True,False,49,400,0.585,13096,1219424,83022,7,7,7,1,4,13,0,,2027-01-24,,2260
+20261228-135513-T1-cold_opus,T1,cold,opus,True,False,90,706,1.325,13715,987826,106610,22,5,15,9,5,6,0,,2027-01-24,,3219
+20261228-144556-T2-cold_haiku,T2,cold,haiku,True,False,165,294,0.55,28317,8694036,203880,0,23,26,27,11,0,1,Approved,2027-01-24,,2362
+20261228-145055-T2-cold_sonnet,T2,cold,sonnet,True,False,56,664,0.585,12597,1443309,78599,9,8,6,5,2,15,1,Approved,2027-01-24,,1612
+20261228-150203-T2-cold_opus,T2,cold,opus,True,False,117,861,1.828,16405,2159012,133439,24,6,12,15,9,12,1,Approved,2027-01-24,,2789
+20261228-151629-T2-warm_haiku,T2,warm,haiku,True,False,106,166,0.262,22089,4423140,139328,0,20,20,7,15,1,1,Approved,2027-01-24,,2208
+20261228-151920-T2-warm_sonnet,T2,warm,sonnet,True,False,41,793,0.409,9017,847483,58601,2,7,4,3,1,11,1,Approved,2027-01-24,,1552
+20261228-153237-T2-warm_opus,T2,warm,opus,True,False,68,456,0.96,10096,662537,78120,13,5,11,10,6,4,1,Approved,2027-01-24,,2993

@@ -1,0 +1,12 @@
+# never commit
+creds.env
+local.env
+.claude/
+*.pem
+*.key
+
+harbor-logins.txt
+harbor-links.txt
+*.env
+!*.env.example
+.DS_Store
