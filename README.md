@@ -7,6 +7,8 @@ One demo, two things to show:
 
 ## Start here
 
+**[Results: the numbers at a glance](RESULTS.md)**
+
 | File | What it is |
 |---|---|
 | `deck/deck.pdf` | The slides. 1-7 are the main story, 8-11 are backup. |
