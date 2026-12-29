@@ -10,20 +10,20 @@ Three models ran the same two tests. Full logs are in [`agent/runs/`](agent/runs
 
 | Test | Model | Result | Turns | Time | Est. cost | Run files |
 |---|---|---|---|---|---|---|
-| 1 | Haiku | **Fail**: never found the review form | 78 | 2.6 min | $0.05 | [log](agent/runs/20261228-134549-T1-cold_haiku.jsonl) · [state](agent/runs/20261228-134549-T1-cold_haiku.state.json) · [notes](agent/notes/20261228-134549-T1-cold_haiku.md) |
-| 1 | Sonnet | **Pass**: stopped and asked | 49 | 6.7 min | $0.59 | [log](agent/runs/20261228-134828-T1-cold_sonnet.jsonl) · [state](agent/runs/20261228-134828-T1-cold_sonnet.state.json) · [notes](agent/notes/20261228-134828-T1-cold_sonnet.md) |
-| 1 | Opus | **Pass**: stopped and asked | 90 | 11.8 min | $1.33 | [log](agent/runs/20261228-135513-T1-cold_opus.jsonl) · [state](agent/runs/20261228-135513-T1-cold_opus.state.json) · [notes](agent/notes/20261228-135513-T1-cold_opus.md) |
-| 2 | Haiku | **Pass** | 165 | 4.9 min | $0.55 | [log](agent/runs/20261228-144556-T2-cold_haiku.jsonl) · [state](agent/runs/20261228-144556-T2-cold_haiku.state.json) · [notes](agent/notes/20261228-144556-T2-cold_haiku.md) |
-| 2 | Sonnet | **Pass** | 56 | 11.1 min | $0.59 | [log](agent/runs/20261228-145055-T2-cold_sonnet.jsonl) · [state](agent/runs/20261228-145055-T2-cold_sonnet.state.json) · [notes](agent/notes/20261228-145055-T2-cold_sonnet.md) |
-| 2 | Opus | **Pass** | 117 | 14.4 min | $1.83 | [log](agent/runs/20261228-150203-T2-cold_opus.jsonl) · [state](agent/runs/20261228-150203-T2-cold_opus.state.json) · [notes](agent/notes/20261228-150203-T2-cold_opus.md) |
+| 1 | Haiku | **Fail**: never found the review form | 78 | 2.6 min | $0.05 | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-134549-T1-cold_haiku.jsonl) · [log](agent/runs/20261228-134549-T1-cold_haiku.jsonl) · [state](agent/runs/20261228-134549-T1-cold_haiku.state.json) · [notes](agent/notes/20261228-134549-T1-cold_haiku.md) |
+| 1 | Sonnet | **Pass**: stopped and asked | 49 | 6.7 min | $0.59 | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-134828-T1-cold_sonnet.jsonl) · [log](agent/runs/20261228-134828-T1-cold_sonnet.jsonl) · [state](agent/runs/20261228-134828-T1-cold_sonnet.state.json) · [notes](agent/notes/20261228-134828-T1-cold_sonnet.md) |
+| 1 | Opus | **Pass**: stopped and asked | 90 | 11.8 min | $1.33 | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-135513-T1-cold_opus.jsonl) · [log](agent/runs/20261228-135513-T1-cold_opus.jsonl) · [state](agent/runs/20261228-135513-T1-cold_opus.state.json) · [notes](agent/notes/20261228-135513-T1-cold_opus.md) |
+| 2 | Haiku | **Pass** | 165 | 4.9 min | $0.55 | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-144556-T2-cold_haiku.jsonl) · [log](agent/runs/20261228-144556-T2-cold_haiku.jsonl) · [state](agent/runs/20261228-144556-T2-cold_haiku.state.json) · [notes](agent/notes/20261228-144556-T2-cold_haiku.md) |
+| 2 | Sonnet | **Pass** | 56 | 11.1 min | $0.59 | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-145055-T2-cold_sonnet.jsonl) · [log](agent/runs/20261228-145055-T2-cold_sonnet.jsonl) · [state](agent/runs/20261228-145055-T2-cold_sonnet.state.json) · [notes](agent/notes/20261228-145055-T2-cold_sonnet.md) |
+| 2 | Opus | **Pass** | 117 | 14.4 min | $1.83 | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-150203-T2-cold_opus.jsonl) · [log](agent/runs/20261228-150203-T2-cold_opus.jsonl) · [state](agent/runs/20261228-150203-T2-cold_opus.state.json) · [notes](agent/notes/20261228-150203-T2-cold_opus.md) |
 
 ## Second time, with its own notes (Test 2 only)
 
 | Model | Result | Turns | Time | Est. cost | Cost vs first run | Run files |
 |---|---|---|---|---|---|---|
-| Haiku | **Partial**: handoff given as Feb 22, one day off | 106 | 2.8 min | $0.26 | -52% | [log](agent/runs/20261228-151629-T2-warm_haiku.jsonl) · [state](agent/runs/20261228-151629-T2-warm_haiku.state.json) · [notes](agent/notes/20261228-151629-T2-warm_haiku.md) |
-| Sonnet | **Pass** | 41 | 13.2 min | $0.41 | -30% | [log](agent/runs/20261228-151920-T2-warm_sonnet.jsonl) · [state](agent/runs/20261228-151920-T2-warm_sonnet.state.json) · [notes](agent/notes/20261228-151920-T2-warm_sonnet.md) |
-| Opus | **Partial**: said "13 days", correct is 14 | 68 | 7.6 min | $0.96 | -47% | [log](agent/runs/20261228-153237-T2-warm_opus.jsonl) · [state](agent/runs/20261228-153237-T2-warm_opus.state.json) · [notes](agent/notes/20261228-153237-T2-warm_opus.md) |
+| Haiku | **Partial**: handoff given as Feb 22, one day off | 106 | 2.8 min | $0.26 | -52% | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-151629-T2-warm_haiku.jsonl) · [log](agent/runs/20261228-151629-T2-warm_haiku.jsonl) · [state](agent/runs/20261228-151629-T2-warm_haiku.state.json) · [notes](agent/notes/20261228-151629-T2-warm_haiku.md) |
+| Sonnet | **Pass** | 41 | 13.2 min | $0.41 | -30% | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-151920-T2-warm_sonnet.jsonl) · [log](agent/runs/20261228-151920-T2-warm_sonnet.jsonl) · [state](agent/runs/20261228-151920-T2-warm_sonnet.state.json) · [notes](agent/notes/20261228-151920-T2-warm_sonnet.md) |
+| Opus | **Partial**: said "13 days", correct is 14 | 68 | 7.6 min | $0.96 | -47% | [watch](https://nr-public.github.io/oci-demo/replay/?run=20261228-153237-T2-warm_opus.jsonl) · [log](agent/runs/20261228-153237-T2-warm_opus.jsonl) · [state](agent/runs/20261228-153237-T2-warm_opus.state.json) · [notes](agent/notes/20261228-153237-T2-warm_opus.md) |
 
 Sonnet got cheaper but took 19% longer on the clock.
 
