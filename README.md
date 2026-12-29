@@ -64,6 +64,7 @@ Run names look like `<date>-<time>-T2-warm_sonnet`: test, cold (no notes) or war
 - `agent/notes/`: what each agent wrote down after a run; the warm runs start from these.
 - `agent/requirements/`: the plain-English requests given to the agent (`requirement-3` was designed but not run).
 - `agent/setup/`: scripts and prompt used to launch and summarise runs.
+- `agent/setup/run-with-codex.md`: how to run the agent with Codex (untested).
 - `evaluator/`: the answer key (`tests.json`) and the read-only checker and reset scripts.
 - `oic/`: console build steps and sample requests and responses.
 
